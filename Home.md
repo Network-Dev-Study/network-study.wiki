@@ -16,6 +16,7 @@
 * [2023년 12월 15일 (금)](https://github.com/Network-Dev-Study/network-study/wiki/2023%EB%85%84-12%EC%9B%94-15%EC%9D%BC-(%EA%B8%88))
 * [2023년 12월 22일 (금)](https://github.com/Network-Dev-Study/network-study/wiki/2023%EB%85%84-12%EC%9B%94-22%EC%9D%BC-(%EA%B8%88))
 * [2024년 01월 05일 (금)](https://github.com/Network-Dev-Study/network-study/wiki/2024%EB%85%84-01%EC%9B%94-05%EC%9D%BC-(%EA%B8%88))
+* [2024년 01월 12일 (금)](https://github.com/Network-Dev-Study/network-study/wiki/2024%EB%85%84-01%EC%9B%94-12%EC%9D%BC-(%EA%B8%88))
 
 <br>
 
